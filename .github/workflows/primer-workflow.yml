@@ -1,0 +1,21 @@
+name: Mi primer pipeline
+
+on: 
+  push: 
+
+jobs:
+  bienvenida:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Saludar
+        run: echo "Hola, estoy aprendiendo CI/CD"
+
+      - name: Mostrar fecha
+        run: date
+
+      - name: Mostrar sistema operativo
+        run: uname -a
+
+      - name: Finalizar
+        run: echo "Pipeline ejecutado correctamente"
