@@ -17,5 +17,8 @@ jobs:
       - name: Mostrar sistema operativo
         run: uname -a
 
+      - name: Simular un error
+        run: exit 1
+        
       - name: Finalizar
         run: echo "Pipeline ejecutado correctamente"
